@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Restaurant_Order_Project", "Restaurant_Order_Project\Restaurant_Order_Project.csproj", "{52619EDF-BCBE-4CD3-B7FB-C32F9F83476D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{52619EDF-BCBE-4CD3-B7FB-C32F9F83476D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{52619EDF-BCBE-4CD3-B7FB-C32F9F83476D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{52619EDF-BCBE-4CD3-B7FB-C32F9F83476D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{52619EDF-BCBE-4CD3-B7FB-C32F9F83476D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FCCF66CA-A144-4637-AC5B-C3833F24EC7B}
+	EndGlobalSection
+EndGlobal
